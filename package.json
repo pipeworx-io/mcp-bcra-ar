@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-bcra-ar",
+  "version": "0.1.0",
+  "description": "Banco Central de la Republica Argentina pack. Official exchange rates and monetary statistics from the Banco Central de la Republica Argentina (BCRA).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-bcra-ar": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "bcra-ar"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-bcra-ar.git"
+  },
+  "mcpName": "io.github.pipeworx-io/bcra-ar",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "bcra-ar",
+    "gatewaySlug": "bcra-ar",
+    "sourceHash": "v1-0ea4a43ec6e7981d9e6396e600980d2d4eb265b72d675f35bf97f434e30a70ed",
+    "sourceCommit": "c8d8512b786fa1f98e3c8b8cb2b9eeeb71673bdc"
+  }
+}
